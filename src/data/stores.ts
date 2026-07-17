@@ -164,7 +164,7 @@ export const STORES: Store[] = [
     facebook: FACEBOOK,
     tiktok: TIKTOK,
     youtube: YOUTUBE,
-    hours: TIMING,
+    hours: "Mon–Sun: 9:00 AM – 12:00 AM",
     services: ["Signature Fragrances", "Inspired Editions", "Gift Wrapping"],
   },
 ];
