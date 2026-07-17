@@ -90,7 +90,7 @@ export const STORES: Store[] = [
     phone: PHONE_QA_DOHA,
     whatsapp: WA_QA_DOHA,
     email: EMAIL,
-    address: "Al Wakrah Old Souq, Al Wakrah, Qatar",
+    address: "Souq Waqif, Doha, Qatar",
     mapsUrl: "https://maps.app.goo.gl/xYuzua3m9sj6LSzUA",
     mapEmbed: "https://www.google.com/maps?q=Souq+Waqif+Doha&output=embed",
     website: WEBSITE,
