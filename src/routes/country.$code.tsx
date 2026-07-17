@@ -103,7 +103,7 @@ function CountryPage() {
               </div>
             )}
             {s.description && (
-              <p className="line-clamp-2 px-5 py-4 text-sm text-muted-foreground">
+               <p className="px-5 py-4 text-sm leading-6 text-muted-foreground">
                 {s.description}
               </p>
             )}
