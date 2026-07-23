@@ -154,7 +154,7 @@ export const STORES: Store[] = [
       "Our Dubai fragrance store in the vibrant Al Karama district, bringing together timeless scents and a welcoming shopping experience in the heart of the city.",
     image: imgdubai,
     phone: PHONE_AE_DUBAI,
-    whatsapp: WA_QA_DOHA,
+    whatsapp: WA_AE_DUBAI,
     email: EMAIL,
     address: "Al Karama, Dubai, United Arab Emirates",
     mapsUrl: "https://maps.app.goo.gl/3rLownc6qp4CAs2y9",
