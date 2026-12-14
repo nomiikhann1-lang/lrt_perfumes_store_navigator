@@ -19,6 +19,7 @@
     import imgwakrah from "@/assets/store-al-wakrah.jpeg"
     import imgalkhor from "@/assets/store-al-khor.jpg"
     import imgdubai from "@/assets/Karama.jpg"
+    import imgmansoura from "@/assets/Mansoura.jpeg"
 
 
 export type Store = {
@@ -123,28 +124,28 @@ export const STORES: Store[] = [
     hours: TIMING,
     services: ["Signature Fragrances", "Inspired Editions", "Gift Boxes"],
   },
-  {
-    id: "alkhor-qatar",
-    country: "qa",
-    name: "Downtown Souq",
-    city: "Al Khor",
-    description:
-      "Find us at Al Khor’s marina promenade, offering a relaxing fragrance destination with a touch of the city’s seaside atmosphere.",
-    image: imgalkhor,
-    phone: PHONE_QA_ALKHOR,
-    whatsapp: WA_QA_ALKHOR,
-    email: EMAIL,
-    address: "Downtown Souq, Al Khor Coastal Rd, Al Khor, Qatar",
-    mapsUrl: "https://maps.app.goo.gl/dTaV2964FEVRGmEG7",
-    mapEmbed: "https://www.google.com/maps?q=Lrt+Perfumes+Al+Khor&output=embed",
-    website: WEBSITE,
-    instagram: INSTAGRAM,
-    facebook: FACEBOOK,
-    tiktok: TIKTOK,
-    youtube: YOUTUBE,
-    hours: TIMING,
-    services: ["Signature Fragrances", "Custom Blending", "Gift Boxes"],
-  },
+    {
+      id: "alkhor-qatar",
+      country: "qa",
+      name: "Downtown Souq",
+      city: "Al Khor",
+      description:
+        "Discover LRT Perfumes at Al Meera, Mansoura–Doha. Explore our signature fragrances, personalized blends, and exclusive gift collections at a convenient neighborhood shopping destination in the heart of Doha.",
+      image: imgalkhor,
+      phone: PHONE_QA_ALKHOR,
+      whatsapp: WA_QA_ALKHOR,
+      email: EMAIL,
+      address: "Downtown Souq, Al Khor Coastal Rd, Al Khor, Qatar",
+      mapsUrl: "https://maps.app.goo.gl/dTaV2964FEVRGmEG7",
+      mapEmbed: "https://www.google.com/maps?q=Lrt+Perfumes+Al+Khor&output=embed",
+      website: WEBSITE,
+      instagram: INSTAGRAM,
+      facebook: FACEBOOK,
+      tiktok: TIKTOK,
+      youtube: YOUTUBE,
+      hours: TIMING,
+      services: ["Signature Fragrances", "Custom Blending", "Gift Boxes"],
+    },
 
   {
     id: "mansoura-qatar",
@@ -153,7 +154,7 @@ export const STORES: Store[] = [
     city: "Doha",
     description:
       "Find us at Al Khor’s marina promenade, offering a relaxing fragrance destination with a touch of the city’s seaside atmosphere.",
-    image: imgalkhor,
+    image: imgmansoura,
     phone: +974 3060 5511,
     whatsapp: +97430605511,
     email: EMAIL,
