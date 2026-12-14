@@ -145,6 +145,31 @@ export const STORES: Store[] = [
     hours: TIMING,
     services: ["Signature Fragrances", "Custom Blending", "Gift Boxes"],
   },
+
+  {
+    id: "mansoura-qatar",
+    country: "qa",
+    name: "Mansoura",
+    city: "Doha",
+    description:
+      "Find us at Al Khor’s marina promenade, offering a relaxing fragrance destination with a touch of the city’s seaside atmosphere.",
+    image: imgalkhor,
+    phone: +974 3060 5511,
+    whatsapp: +97430605511,
+    email: EMAIL,
+    address: "Al Meera, Mansoura-Doha",
+    mapsUrl: "https://maps.app.goo.gl/ChWmmxEMppYWg53eA",
+    mapEmbed: "https://www.google.com/maps/place/LRT+Perfumes+Mansoura",
+    website: WEBSITE,
+    instagram: INSTAGRAM,
+    facebook: FACEBOOK,
+    tiktok: TIKTOK,
+    youtube: YOUTUBE,
+    hours: TIMING,
+    services: ["Signature Fragrances", "Custom Blending", "Gift Boxes"],
+  },
+
+
   {
     id: "karama-dubai",
     country: "ae",
